@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Production build
+dist/
+
+# Environment variables (SECURITY!)
+.env
+server/.env
+
+# Local uploads
+server/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
